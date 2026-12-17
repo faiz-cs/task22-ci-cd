@@ -62,6 +62,7 @@ pipeline {
                 )]) {
                     sh '''
                         set +x
+			rm -rf gitops
 
                         git clone --branch main \
                         $GITOPS_REPO gitops
