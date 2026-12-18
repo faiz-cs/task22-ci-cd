@@ -105,7 +105,7 @@ HTML = """
         <section class="cards">
             <div class="card">
                 <h3>Application</h3>
-                <p>Task 22 CI/CD Demo</p>
+                <p>Task 22 CI/CD website</p>
             </div>
 
             <div class="card">
